@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 254 · **Open PRs**: 37 · **Closed issues**: 210 · **Open issues**: 151 · **Commits**: 621
+- **Releases**: 35 · **Merged PRs**: 254 · **Open PRs**: 36 · **Closed issues**: 210 · **Open issues**: 151 · **Commits**: 621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 7 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 15 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 0 | 5 | 19 | 0 | 2 | 10 |
-| 360d | 2025-12-11 | 0 | 8 | 21 | 3 | 12 | 10 |
-| last720d | 2024-12-16 | 6 | 38 | 27 | 13 | 40 | 40 |
+| 30d | 2026-11-07 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-08 | 0 | 0 | 14 | 0 | 1 | 0 |
+| last180d | 2026-06-10 | 0 | 5 | 18 | 0 | 2 | 10 |
+| 360d | 2025-12-12 | 0 | 8 | 20 | 3 | 12 | 10 |
+| last720d | 2024-12-17 | 6 | 38 | 26 | 13 | 40 | 40 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for python-lsp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T04:55:43Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T05:18:08Z._
