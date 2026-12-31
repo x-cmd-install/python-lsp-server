@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,614 · **Forks**: 273 · **Open issues**: 362 · **Contributors**: 166
+- **Stars**: 2,614 · **Forks**: 276 · **Open issues**: 362 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 254 · **Open PRs**: 54 · **Closed issues**: 210 · **Open issues**: 152 · **Commits**: 621
+- **Releases**: 35 · **Merged PRs**: 254 · **Open PRs**: 56 · **Closed issues**: 210 · **Open issues**: 152 · **Commits**: 621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 22 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 26 | 0 | 2 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 30 | 0 | 2 | 0 |
-| last180d | 2026-07-03 | 0 | 5 | 36 | 0 | 3 | 10 |
-| 360d | 2026-01-04 | 0 | 8 | 36 | 3 | 13 | 10 |
-| last720d | 2025-01-09 | 6 | 38 | 44 | 12 | 41 | 40 |
+| 30d | 2026-12-01 | 0 | 0 | 24 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 28 | 0 | 2 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 32 | 0 | 2 | 0 |
+| last180d | 2026-07-04 | 0 | 5 | 38 | 0 | 3 | 10 |
+| 360d | 2026-01-05 | 0 | 8 | 38 | 3 | 13 | 10 |
+| last720d | 2025-01-10 | 6 | 38 | 46 | 12 | 41 | 40 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for python-lsp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:13:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:24:32Z._
